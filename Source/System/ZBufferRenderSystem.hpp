@@ -14,7 +14,7 @@
 // Forward declaration
 class BaseRenderSystem;
 
-// Read this https://github.com/randspace0/cit207-polygon-paint
+// Read this https://github.com/randspace/cit207-polygon-paint
 class ZBufferRenderSystem
 {
 public:
